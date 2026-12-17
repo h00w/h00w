@@ -263,6 +263,19 @@ These repositories reflect broader systems, security, embedded, research and dev
 
 ---
 
+## Svalry — Your thinking, kept.
+
+A private knowledge workspace for Markdown projects, research, decisions and AI conversation exports. Notes save automatically with recoverable version history; current notes export as ordinary Markdown files in project folders.
+
+- **Portable project knowledge:** Markdown, folders, ZIP archives and textual ChatGPT or Claude conversation imports.
+- **Recoverable work:** serialized autosaves, conflict-aware imports, archived notes and version restoration.
+- **Independent hosting:** a standalone Node.js and SQLite edition, with Docker Compose and VPS deployment instructions.
+- **Clear boundaries:** folder watching runs while the workspace is open; repository documentation is imported as a snapshot.
+
+[Public project overview](https://hendarmawan.se/projects/svalry/) · [Public repository catalog](https://hendarmawan.se/projects/catalog/) · [Private workspace — owner sign-in required](https://svalry.hendar2-0.chatgpt.site)
+
+---
+
 ## Engineering principles
 
 > **AI is not production-ready when the model works. It is production-ready when the system can be trusted, observed, updated, recovered and governed.**
